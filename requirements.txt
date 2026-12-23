@@ -1,0 +1,6 @@
+# Tested with Python 3.12 (macOS, Apple silicon)
+GPy==1.13.2
+numpy>=1.24,<2      # GPy 1.13 is not compatible with NumPy 2
+scipy>=1.10,<=1.12  # GPy 1.13 requires scipy<=1.12
+matplotlib>=3.7
+jupyter
